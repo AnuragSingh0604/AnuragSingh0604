@@ -8,8 +8,14 @@ I build web applications that make complex workflows easier to manage. I have 2+
 
 - **Frontend:** React, Next.js, TypeScript, Redux Toolkit, Material UI, Tailwind CSS
 - **Backend:** Node.js, Express, REST APIs
-- **Data:** MySQL, MongoDB, Sequelize, Mongoose
+- **Data:** PostgreSQL, MySQL, Sequelize, Mongoose
 - **Cloud and tools:** AWS, Docker, Nginx, Jest, Git, CI/CD, Claude, Codex, Antigravity
+
+## Live products I've contributed to
+
+- [Avsar](https://avsar.ae/)
+- [Avsar Careers](https://carrer.avsar.in/)
+- [HR10x CRM](https://qa.crm.hr10x.com/)
 
 ## Selected experience
 
