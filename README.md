@@ -1,27 +1,29 @@
-<h3 align="center">Welcome to my page! I'm Anurag, Fullstack developer from Bihar, India, currently living in Banglore , Karnatka.</h3>
+# Anurag Kumar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anuragsingh0604&label=Profile%20views&color=0e75b6&style=flat" alt="anuragsingh0604" /> </p>
+**Full-stack Software Engineer | React, Next.js, TypeScript, Node.js**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anuragsingh0604" alt="anuragsingh0604" /></a> </p>
+I build web applications that make complex workflows easier to manage. I have 2+ years of experience working across frontend features, backend APIs, integrations, and deployment.
 
-- 💬 Ask me about **HTML, CSS, JavaScript (Frontend: React), Backend (Node.js, NestJS), Database (MongoDB).**
+## What I work with
 
-- 📫 How to reach me **anurag2307singh@gmail.com**
+- **Frontend:** React, Next.js, TypeScript, Redux Toolkit, Material UI, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs
+- **Data:** MySQL, MongoDB, Sequelize, Mongoose
+- **Cloud and tools:** AWS, Docker, Nginx, Jest, Git, CI/CD, Claude, Codex, Antigravity
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/12YsodUrHg4hOZvNPY3m1xniAh93qXvs_/view?usp=drivesdk](https://drive.google.com/file/d/12YsodUrHg4hOZvNPY3m1xniAh93qXvs_/view?usp=drivesdk)
+## Selected experience
 
-- ⚡ Fun fact **"Artificial intelligence is cool, but have you ever tried explaining your bug to a rubber duck? 🦆💻"**
+- Built applicant management workflows at Avsar that helped reduce candidate onboarding time by 40%.
+- Developed a server-side data grid for 10,000+ records with filtering, pagination, and sub-second response times.
+- Automated compliance document workflows, reducing data-entry errors by more than 80%.
+- At Worklens, built an ATS candidate pipeline that improved recruiter triage by 30% and increased PDF generation from 3 to 5 files per second.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/anurag-singh-000602209/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anurag singh" height="30" width="40" /></a>
-</p>
+## Selected projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- [Yavda Analytics](https://github.com/AnuragSingh0604/Yavda-Analytics) — A MERN application for salary insights and tax calculations.
+- [Jobberdash](https://github.com/AnuragSingh0604/Jobberdash) — A Next.js and TypeScript interface for column mapping and data verification.
+- [Blog Project](https://github.com/AnuragSingh0604/blogProject) — A React and NestJS blog with authentication and post interactions.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anuragsingh0604&show_icons=true&locale=en&layout=compact" alt="anuragsingh0604" /></p>
+## Connect
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anuragsingh0604&show_icons=true&locale=en" alt="anuragsingh0604" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anuragsingh0604&" alt="anuragsingh0604" /></p>
+[Email](mailto:anurag2307singh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anurag-singh-000602209/) · [LeetCode](https://leetcode.com/u/anurag0604/) · [GitHub](https://github.com/AnuragSingh0604)
