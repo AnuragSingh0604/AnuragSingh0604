@@ -4,18 +4,21 @@
 
 I build web applications that make complex workflows easier to manage. I have 2+ years of experience working across frontend features, backend APIs, integrations, and deployment.
 
-## What I work with
+## Technical skills
 
-- **Frontend:** React, Next.js, TypeScript, Redux Toolkit, Material UI, Tailwind CSS
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React, Next.js, Redux, Redux Toolkit, Tailwind CSS, Material UI
 - **Backend:** Node.js, Express, REST APIs
-- **Data:** PostgreSQL, MySQL, Sequelize, Mongoose
-- **Cloud and tools:** AWS, Docker, Nginx, Jest, Git, CI/CD, Claude, Codex, Antigravity
+- **Databases:** PostgreSQL, MySQL, Sequelize
+- **Cloud and DevOps:** AWS EC2, AWS S3, Docker, Kubernetes, Nginx, CI/CD
+- **Testing and performance:** Jest, Core Web Vitals, lazy loading, code splitting
+- **AI development tools:** Claude AI, Codex, Antigravity
 
 ## Live products I've contributed to
 
+- [HR10x CRM (QA)](https://qa.crm.hr10x.com/)
+- [Avsar Careers](https://career.avsar.in/?country=india&page=1)
 - [Avsar](https://avsar.ae/)
-- [Avsar Careers](https://carrer.avsar.in/)
-- [HR10x CRM](https://qa.crm.hr10x.com/)
 
 ## Selected experience
 
