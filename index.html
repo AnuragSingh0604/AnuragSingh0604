@@ -11401,13 +11401,26 @@
         }
     </style>
 <style id="reel-final">
-  .reel-section{padding:20px 0 36px;background:#fff;perspective:none}
-  .reel-section .wrap{max-width:960px}
+  .reel-section{padding:24px 0 42px;background:#fff;perspective:none}
+  .reel-section .wrap{max-width:780px}
+  .laptop-lid{
+    position:relative;
+    background:#141414;
+    padding:14px 14px 16px;
+    border-radius:16px 16px 4px 4px;
+    border:1px solid #2a2a2a;
+    box-shadow:0 20px 44px rgba(0,0,0,.18);
+  }
+  .laptop-lid::before{
+    content:"";
+    position:absolute;top:6px;left:50%;transform:translateX(-50%);
+    width:5px;height:5px;border-radius:50%;background:#333;
+  }
   .reel-panel{
     position:relative;width:100%;max-width:100%;aspect-ratio:16/9;
     padding:0;overflow:hidden;
     background:#000;
-    border:1px solid #0a0a0a;
+    border:0;
     border-radius:4px;
     box-shadow:none !important;
     transform:none !important;
@@ -11418,8 +11431,26 @@
     display:block;width:100%;height:100%;object-fit:cover;
     background:#000;border:0;transform:none !important;will-change:auto
   }
-  @media(max-width:900px){.reel-panel{max-width:100%}}
-  @media(max-width:700px){.reel-panel{border-radius:3px}}
+  .laptop-base{
+    position:relative;
+    height:14px;
+    margin:0 -24px;
+    background:linear-gradient(180deg,#e5e7eb 0%,#9ca3af 100%);
+    border-radius:2px 2px 12px 12px;
+    box-shadow:0 8px 18px rgba(0,0,0,.14);
+  }
+  .laptop-base::before{
+    content:"";
+    position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:88px;height:4px;
+    background:#6b7280;
+    border-radius:0 0 4px 4px;
+  }
+  @media(max-width:700px){
+    .laptop-lid{padding:10px 10px 12px;border-radius:12px 12px 3px 3px}
+    .laptop-base{margin:0 -10px;height:10px}
+    .laptop-base::before{width:56px;height:3px}
+  }
 </style>
 </head>
 
@@ -11536,16 +11567,18 @@
             </div>
         </section>
         <section class="reel-section" aria-label="Cinematic portfolio showcase">
-          <div class="wrap">
-            <div class="reel-panel">
-              <video class="portfolio-reel" autoplay muted loop playsinline preload="metadata"
-                     poster="assets/portfolio-poster.jpg"
-                     aria-label="Silent cinematic showcase of project screens">
-                <source src="assets/portfolio-film.mp4" type="video/mp4">
-                Your browser does not support video playback.
-              </video>
+            <div class="wrap">
+                <div class="laptop-lid">
+                    <div class="reel-panel">
+                        <video class="portfolio-reel" autoplay muted loop playsinline preload="metadata"
+                            poster="assets/portfolio-poster.jpg" aria-label="Silent cinematic showcase of project screens">
+                            <source src="assets/portfolio-film.mp4" type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                    </div>
+                </div>
+                <div class="laptop-base" aria-hidden="true"></div>
             </div>
-          </div>
         </section>
         <section class="section professional" id="professional">
             <div class="wrap">
