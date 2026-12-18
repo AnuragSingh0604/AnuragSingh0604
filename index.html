@@ -11446,7 +11446,21 @@
     background:#6b7280;
     border-radius:0 0 4px 4px;
   }
+  .portrait-frame{
+    clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%);
+    padding:8px !important;
+    background:linear-gradient(145deg,#0B1220,#173B6C) !important;
+    border:0 !important;
+    border-radius:0 !important;
+    box-shadow:none !important;
+  }
+  .portrait-frame img{
+    clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%);
+    border:0 !important;
+    border-radius:0 !important;
+  }
   @media(max-width:700px){
+    .portrait-frame{padding:6px !important}
     .laptop-lid{padding:10px 10px 12px;border-radius:12px 12px 3px 3px}
     .laptop-base{margin:0 -10px;height:10px}
     .laptop-base::before{width:56px;height:3px}
