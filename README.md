@@ -12,6 +12,8 @@
   &nbsp;
   <a href="mailto:anurag2307singh@gmail.com"><img src="https://img.shields.io/badge/EMAIL-312E81?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Email" /></a>
   &nbsp;
+  <a href="tel:+917294985449"><img src="https://img.shields.io/badge/%2B91%207294985449-1E1B4B?style=for-the-badge&logo=whatsapp&logoColor=22D3EE" alt="Phone" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/anurag-singh-000602209/"><img src="https://img.shields.io/badge/LINKEDIN-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://leetcode.com/u/anurag0604/"><img src="https://img.shields.io/badge/LEETCODE-0F172A?style=for-the-badge&logo=leetcode&logoColor=FBBF24" alt="LeetCode" /></a>
@@ -129,6 +131,10 @@
   <strong>Currently interested in full-stack and AI product engineering.</strong><br/><br/>
   <a href="mailto:anurag2307singh@gmail.com">
     <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-312E81?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Get in touch" />
+  </a>
+  &nbsp;
+  <a href="tel:+917294985449">
+    <img src="https://img.shields.io/badge/%2B91%207294985449-1E1B4B?style=for-the-badge&logo=whatsapp&logoColor=22D3EE" alt="Call +91 7294985449" />
   </a>
   &nbsp;
   <a href="https://anuragsingh0604.github.io/AnuragSingh0604/">
