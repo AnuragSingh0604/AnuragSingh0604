@@ -38,7 +38,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://qa.crm.hr10x.com/">
-        <img src="https://image.thum.io/get/width/1000/crop/560/noanimate/https://qa.crm.hr10x.com/" width="100%" alt="HR10x CRM preview" />
+        <img src="assets/crm/crm-applicants.png" width="100%" alt="HR10x CRM preview" />
       </a>
       <h3>HR10x CRM</h3>
       <p>Applicant management, data-heavy views, and compliance workflows for recruiting teams.</p>
